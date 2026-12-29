@@ -1,0 +1,22 @@
+{
+  "hints": {
+    "wheel": "change number",
+    "press": "reset"
+  },
+  "root": [
+    "app"
+  ],
+  "elements": {
+    "app": {
+      "type": "canvas",
+      "props": {
+        "view": {
+          "w": 240,
+          "h": 320
+        },
+        "fullscreen": true,
+        "caption": "Hello r1. Turn the wheel to change the number and press to reset."
+      }
+    }
+  }
+}

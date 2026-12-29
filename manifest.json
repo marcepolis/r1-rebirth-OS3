@@ -1,0 +1,61 @@
+{
+  "id": "REPLACE_WITH_ISSUED_ID",
+  "owner": "REPLACE_WITH_OWNER",
+  "version": "1",
+  "tier": 2,
+  "sdk": ">=1.0 <2",
+  "surfaces": [
+    "r1"
+  ],
+  "requires": [],
+  "origin": null,
+  "name": "Hello r1",
+  "summary": "A small r1 starter app",
+  "language": "en",
+  "icon": "cctv",
+  "permissions": [
+    "screen",
+    "input.nav"
+  ],
+  "tools": {
+    "uses": [
+      "draw.clear",
+      "draw.text",
+      "frame.on",
+      "input.on"
+    ]
+  },
+  "triggers": [
+    {
+      "kind": "home-card"
+    }
+  ],
+  "ui": {
+    "home": "ui/home.card.json",
+    "screens": []
+  },
+  "entry": "main.js",
+  "scripts": [],
+  "net": {
+    "hosts": []
+  },
+  "budget": {
+    "cpuMsPerMinute": 10000,
+    "memoryMb": 32,
+    "wakeupsPerHour": 0,
+    "os3CallsPerHour": 0,
+    "os3CallsPerDay": 0,
+    "os3AnswerTtlMin": 10,
+    "os3ToolsPerHour": 60,
+    "os3ToolsPerDay": 500,
+    "netCallsPerHour": 3000
+  },
+  "os3": {
+    "uses": [],
+    "tools": []
+  },
+  "exposes": {
+    "tools": [],
+    "state": []
+  }
+}
